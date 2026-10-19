@@ -10,3 +10,5 @@ Whenever you design a REST API, you should strive for:
 * flexibility
   * empower the clients of your API
   * although, try to keep things simple unless there's no alternative
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

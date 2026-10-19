@@ -50,3 +50,5 @@ For this reason, using _movement_ as a resource would be a bad design choice bec
 Instead, resources for such an application could be things such as notifications, deposits, ... (i.e., lower level/fine-grained concepts).
 
 Another example: suppose that an application manages contracts of different types. Assuming that each contract type has many specificities (e.g., different relationships with other concepts), it would actually be bad from a design perspective to create a "contracts" resource as that would force you to manage all the contract details within the representation. Instead, you could have specific resources for each contract type.
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

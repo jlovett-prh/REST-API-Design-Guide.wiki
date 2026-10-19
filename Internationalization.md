@@ -68,3 +68,5 @@ Content-Type: ...
 ```
 
 You MAY also support the definition of multiple languages just like with the Accept-Language header.
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

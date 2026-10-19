@@ -9,3 +9,5 @@ Our most basic security guidelines:
 * log all suspicious activities (useful for forensics)
 * have monitoring in place to detect abnormal usage of your API
 * throttle API usage (see rate limiting section) to try and mitigate Denial of Service (DoS) attacks and block malicious users
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

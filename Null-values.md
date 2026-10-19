@@ -10,3 +10,5 @@ HTTP/1.1 200 OK
     "birthDate": null
 }
 ```
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

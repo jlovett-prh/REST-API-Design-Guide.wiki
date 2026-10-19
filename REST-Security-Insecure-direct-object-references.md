@@ -57,3 +57,5 @@ If we use transparent serialization mechanisms, then all the information present
 
 Of course one might wonder: should the password be part of the response to API calls? The answer is most probably "no".
 Thus, always pay attention to what you serialize and do not hesitate to create REST-API-specific data transfer objects (DTOs) containing ONLY the information that should be serialized and given back to clients.
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

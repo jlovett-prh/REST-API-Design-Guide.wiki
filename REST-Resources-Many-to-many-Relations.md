@@ -51,3 +51,5 @@ You could also create specific resources under either or both sides to retrieve 
 Here's an example: `GET .../orders/<uuid>/products`
 
 With the example above, you can also easily add support for pagination, filtering, sorting, ...
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

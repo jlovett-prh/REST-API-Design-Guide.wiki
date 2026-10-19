@@ -43,3 +43,5 @@ Content-Encoding: gzip
 <gzipped file data>
 ---------------------------d0b473e2-0abf-433e-8c74-faee35ab6e91
 ```
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

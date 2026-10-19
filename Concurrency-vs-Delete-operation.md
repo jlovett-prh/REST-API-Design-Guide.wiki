@@ -14,3 +14,5 @@ Concrete example: you search for data based on a specific criteria and decide to
 If you don't provide the ETag in a delete request, it means that the resource should be deleted whether it has changed or not.
 
 The back-end might also decide that the ETag is mandatory and in that case it would return an 4xx error if you didn't specify the ETag.
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

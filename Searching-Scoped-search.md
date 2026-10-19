@@ -4,3 +4,5 @@ GET .../owners/5678/dogs?q=foo+bar
 ```
 
 No need for explicitly adding "search" in the URI. This is made explicit by the presence of the 'q' parameter.
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

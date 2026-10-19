@@ -4,3 +4,5 @@ GET .../search?q=foo+bar
 ```
 
 In the example above, 'q' represents the query string. Wildcards MAY also be used.
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

@@ -12,3 +12,5 @@ You MAY also support Google-style search on all fields using the "q" query param
 GET .../dogs?q=black
 ```
 In the example above, 'q' represents the query string. Wildcards MAY also be used.
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

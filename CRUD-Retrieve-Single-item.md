@@ -10,3 +10,5 @@ To retrieve a single item, you MUST issue a GET request against a single item (e
 * SHOULD set the Last-Modified header to the last modification time stamp
 * SHOULD set the Content-Type header
 * SHOULD set the ETag header to the current ETag value
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

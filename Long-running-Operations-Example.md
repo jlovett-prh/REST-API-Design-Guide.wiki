@@ -31,3 +31,5 @@ GET /reports/<uuid>
     // data
 }
 ```
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

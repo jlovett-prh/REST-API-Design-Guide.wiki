@@ -72,3 +72,5 @@ In some cases it might be useful to provide a dedicated resource where your API 
 This MAY be useful for cases where clients should be able to easily check for the presence of warnings without retrieving representations of the entities.
 
 Another design approach for this would be to retrieve the representation and ONLY include metadata and/or warnings (e.g., using filtering by includes or styles), but this feels less intuitive and might also cause processing overhead depending on how the API is implemented.
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

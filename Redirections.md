@@ -11,3 +11,5 @@ When a redirection is permanent, you should return a 301 status code. It means t
 
 # Temporary redirections
 When a redirection is temporary, you SHOULD return a 303 or 307 status code (see the status codes table for more guidance).
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

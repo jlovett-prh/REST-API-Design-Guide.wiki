@@ -55,3 +55,5 @@ To limit the number of actions in your REST API you could try to:
 * regroup/isolate actions under a generic pseudo-resource (e.g., utilities) so as to avoid creating an RPC-like API
 
 If you MUST define the action apart from actual resources, then make sure to clearly document that the action is NOT a resource.
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

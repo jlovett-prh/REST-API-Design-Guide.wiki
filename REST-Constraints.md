@@ -24,3 +24,5 @@
   * clients don't assume that any particular action is available for any particular resources
 
 For a more detailed overview, check out the [REST Wikipedia page](https://en.wikipedia.org/wiki/Representational_state_transfer).
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

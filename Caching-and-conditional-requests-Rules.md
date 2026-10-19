@@ -9,3 +9,5 @@ If you need to add caching and conditional requests support, then you SHOULD:
 * support conditional requests
   * needed for optimistic concurrency control
   * improves performance by skipping execution if preconditions are not met
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

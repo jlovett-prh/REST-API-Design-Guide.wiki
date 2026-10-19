@@ -19,3 +19,5 @@ API clients send special HTTP request headers such as Origin and Access-Control-
 * https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS
 * https://www.html5rocks.com/en/tutorials/cors/
 * http://enable-cors.org/
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

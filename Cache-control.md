@@ -18,3 +18,5 @@ Expires: 0
 
 # Reference
 You can find a great guide about this here: https://developers.google.com/web/fundamentals/performance/optimizing-content-efficiency/http-caching?hl=en
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

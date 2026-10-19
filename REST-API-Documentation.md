@@ -8,3 +8,5 @@ The API documentation should...
 We have chosen to use the [OpenAPI](https://www.openapis.org/) specification to describe our RESTful APIs.
 
 We heavily recommend the contract first approach.
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

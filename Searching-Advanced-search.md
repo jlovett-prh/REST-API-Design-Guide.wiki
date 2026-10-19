@@ -30,3 +30,5 @@ GET .../v1/employees?employer=id1;id2;id3
 ```
 
 Related: https://api.stackexchange.com/docs/vectors
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

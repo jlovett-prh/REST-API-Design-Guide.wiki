@@ -14,3 +14,5 @@ GET ...?sort=title+DESC,author+ASC
 # Sections
 * [[Sorting Metadata]]
 * [[Sorting Example]]
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

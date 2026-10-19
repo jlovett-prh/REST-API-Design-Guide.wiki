@@ -13,3 +13,5 @@ In this section we give some guidance regarding error handling, things to do and
 * [[Error handling Example with parameters]]
 * [[Error handling Example with additional metadata]]
 * [[Error handling Warnings]]
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

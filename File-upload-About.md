@@ -13,3 +13,5 @@ Also, there are considerations around the size, encoding and charset of the file
 * [[File upload Simple file upload example]]
 * [[File upload Complex file upload]]
 * [[File upload Complex file upload example]]
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

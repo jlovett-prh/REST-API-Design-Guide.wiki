@@ -9,3 +9,5 @@ The better alternative is to create REST resources that represent the aggregatio
 When you create compositions or aggregations, the semantics are up to you and depend on what you are trying to achieve. For example, you could decide that end users cannot send updates to a specific composed resource and return a 4xx code.
 
 Or, to take another example, imagine that you create a composition between a _loans_ resource and a _users_ resource, you could let your API clients send updates of either the users, the loans, or both.
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

@@ -95,3 +95,5 @@ Each error should have a unique "key/code" (e.g., detailKey or combination of ti
 As can be see above, a "metadata" object can be added to both the general information part of the error payload and the error details.
 
 This should be seen as a way to provide additional information in error payloads.
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

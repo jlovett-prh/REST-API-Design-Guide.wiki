@@ -53,3 +53,5 @@ GET .../dogs/1234.xml
 ```
 
 The above notation is useful for easily interacting with the API with a simple client (e.g., a Web browser).
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

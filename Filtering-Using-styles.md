@@ -35,3 +35,5 @@ GET /users/<uuid>?style=compact
 > Notice that the "uuid" is provided to allow the client to know where to find the full representation.
 
 This approach works well if you know in advance how your API will be used and which exact fields are necessary. The drawback is that your client can only require those profiles, which might be either too much or not enough for them.
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

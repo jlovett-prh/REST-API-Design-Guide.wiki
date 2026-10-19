@@ -16,3 +16,5 @@ Use cases:
 * API is down
 
 :x: The response MUST NOT include any details in the response body
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

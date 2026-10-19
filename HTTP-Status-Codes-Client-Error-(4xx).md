@@ -94,3 +94,5 @@ Use cases:
 * rate limiting: when limits have been hit and not reset yet
 
 Reference: https://tools.ietf.org/html/rfc6585
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

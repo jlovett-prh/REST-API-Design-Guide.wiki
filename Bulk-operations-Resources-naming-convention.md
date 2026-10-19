@@ -5,3 +5,5 @@ Specifically, assuming that you have a _/employees_ resource, bulk operations SH
 For example in Java, this makes it much easier to implement:
 * /employees maps to a method that accepts a single Employee object and returns an Employee object
 * /employees-bulk maps to a method that accepts a list of Employee objects and returns a list of Employee objects
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

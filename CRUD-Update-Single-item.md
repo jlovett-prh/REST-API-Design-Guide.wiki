@@ -23,3 +23,5 @@ To update a single item you SHOULD issue a POST or PUT request against the singl
 * SHOULD set the Last-Modified header to the last modification time stamp
 * SHOULD set the ETag header to the current ETag value
 * MAY consider using vendor-specific media types to give semantics about the data.
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

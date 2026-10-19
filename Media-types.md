@@ -49,3 +49,5 @@ In addition your API...
 * MUST send a 415 (Unsupported Media Type) error code if it cannot process the client's supplied media type.
 * SHOULD try to leverage vendor-specific media types when possible
   * it helps convey not only data format information, but semantic information about the data
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

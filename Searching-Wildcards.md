@@ -6,3 +6,5 @@ GET .../dogs?name=fo*
 ```
 
 The example above could return all dogs having a name starting with _fo_.
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

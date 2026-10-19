@@ -46,3 +46,5 @@ Two options:
   * can be encoded with Url62 (i.e., URL-safe encoding)
 * API keys MUST be revoked and renewed whenever you think they might have been compromised
 * API keys MUST NEVER be exposed in the UI
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

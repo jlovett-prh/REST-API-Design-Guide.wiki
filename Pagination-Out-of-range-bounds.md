@@ -29,3 +29,5 @@ In the above example, notice that:
 For more details, check out:
 * http://tools.ietf.org/html/draft-ietf-httpbis-p2-semantics-19#section-7.2.5
 * http://stackoverflow.com/questions/11402156/rest-status-code-204-on-paginated-result (2nd answer)
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

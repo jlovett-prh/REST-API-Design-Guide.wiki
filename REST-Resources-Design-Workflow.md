@@ -20,3 +20,5 @@ Second, split the data set into resources, then for each resource:
 
 :x: ATTENTION:
 > DO NOT try to create a 1:1 mapping between your relational model and your REST API, as it will only lead to maintenance issues down the road. Consider your data model and the REST resources as separate (although related) things, each with their own set of constraints and design.
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

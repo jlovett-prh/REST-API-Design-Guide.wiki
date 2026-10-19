@@ -11,3 +11,5 @@ There are really only 4 possible outcomes in the interaction between an app and 
 * No problem occurred but further action is required by the client (redirection): 3xx codes
 * The application (client) did something wrong (client error): 4xx codes
 * The API did something wrong (server error): 5xx codes
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

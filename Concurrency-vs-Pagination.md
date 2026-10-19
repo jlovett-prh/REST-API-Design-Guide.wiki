@@ -19,3 +19,5 @@ Check out the [[Pagination-Example]] page.
 
 # Alternative
 Alternatively, the ETag value can be provided in the representation.
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

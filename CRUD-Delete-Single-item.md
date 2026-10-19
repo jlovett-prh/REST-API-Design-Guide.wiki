@@ -12,3 +12,5 @@ To delete a single item you MUST issue a DELETE request against the single item 
 * SHOULD return HTTP 202 (Accepted) if the deletion is accepted but is not immediate
   * in that case the _Location_ header should provide a link to where the client can poll for the final result of the operation
 * MUST return 404 if the resource was not found
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

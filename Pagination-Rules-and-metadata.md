@@ -57,3 +57,5 @@ You MAY add support for a "excludeMetadata" URI parameter if you want your API c
 
 ## Example
 Check out the [[Pagination-Example]] page for a representative example.
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

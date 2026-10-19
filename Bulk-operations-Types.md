@@ -23,3 +23,5 @@ Only implement this if you **ABSOLUTELY** require it. Bulk deletion is a dangero
 Rules for the server:
 * SHOULD return HTTP 204 (No Content) if the delete operation is immediate
 * SHOULD return HTTP 202 (Accepted) if the delete operation is NOT immediate
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

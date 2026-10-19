@@ -25,3 +25,5 @@ HTTP/1.1 200 OK
     ...
 }
 ```
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

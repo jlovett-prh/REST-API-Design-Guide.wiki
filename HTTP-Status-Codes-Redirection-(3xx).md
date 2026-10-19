@@ -61,3 +61,5 @@ Use cases:
 * temporarily redirect to another URI
 
 The response SHOULD include the _Location_ header.
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

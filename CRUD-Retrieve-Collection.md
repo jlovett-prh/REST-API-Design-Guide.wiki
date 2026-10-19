@@ -20,3 +20,5 @@ Collections can be very large. For this reason, all collection responses SHOULD 
 
 # No results
 When there are no entries matching the criteria, just return the same data structure with an empty "items" array (i.e., do not return a 404!).
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

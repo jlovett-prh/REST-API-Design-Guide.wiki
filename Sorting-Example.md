@@ -30,3 +30,5 @@ GET /dogs?sort=title+DESC,author+ASC
     }
 }
 ```
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

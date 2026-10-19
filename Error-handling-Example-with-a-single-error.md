@@ -22,3 +22,5 @@ HTTP/1.1 400
 
 > Notice how the type, titleKey and detailKey define a namespace for errors of this specific type.
 You SHOULD apply this consistently to avoid naming conflicts.
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

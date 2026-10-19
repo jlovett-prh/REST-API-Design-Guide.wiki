@@ -8,3 +8,5 @@ If your API supports it, then they could add the extension in the URL:
 ```
 GET /search.xml?q=foo+bar
 ```
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

@@ -12,3 +12,5 @@ If you implement this, then your API should use the following HTTP headers:
 
 # HTTP status codes to use
 * 429 (Too Many Requests): when the client sent too many requests in a given time frame ([RFC 6585](https://tools.ietf.org/html/rfc6585))
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

@@ -5,3 +5,5 @@ If the Web Application Firewall (WAF) in front of the API should inspect the fil
 If no antivirus/antimalware checks have to be performed on the uploaded files then you MAY accept larger files, but you MUST pay careful attention to how those files are handled so as to avoid putting too much (memory/CPU) pressure on the WAF and/or on your API.
 
 For large files (>100MB), it MAY be more adequate to consider using SFTP.
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

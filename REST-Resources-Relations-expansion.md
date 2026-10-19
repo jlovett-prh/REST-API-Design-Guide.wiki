@@ -19,3 +19,5 @@ HTTP/1.1 200 OK
 ```
 
 > You can apply expansion to all relationship types. You can even combine this approach with filtering to give fine control to your API clients.
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

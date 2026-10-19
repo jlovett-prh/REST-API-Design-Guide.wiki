@@ -33,3 +33,5 @@ HTTP/1.1 400
 ```
 
 > Notice in the example above that each error provides a specific identifier. This is not mandatory but can help precisely locate the source of errors.
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

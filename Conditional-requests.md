@@ -21,3 +21,5 @@ For updates, if any of the following is true, then you SHOULD return a 412 (Prec
 * the time stamp provided in the If-Unmodified-Since header does not match the current last modified time stamp of the resource
 
 Your API client has specified the If-Match header on a request and the current ETag is different from the provided one, then you SHOULD return 412 (Precondition Failed) to indicate the client that the precondition was not met.
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

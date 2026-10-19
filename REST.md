@@ -15,3 +15,5 @@ At the core, the main goals of REST are to:
 * simplify interfaces
 
 To realize these goals, REST defines a set principles and constraints.
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

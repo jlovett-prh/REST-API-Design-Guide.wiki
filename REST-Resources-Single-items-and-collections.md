@@ -13,3 +13,5 @@ You could also consider a more fine grained classification:
   * plural noun
 * controller: a controller resource models a procedural concept. Controller resources are like executable functions or actions. Check out the section about Actions for more details
 verb or verb phrase
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

@@ -12,3 +12,5 @@ Resources:
 The goal of REST resources is to expose a uniform interface as described in the previous section.
 
 > Although the internal models of your application may map neatly to resources, it isn't necessarily a one-to-one mapping. Avoid leaking implementation details out to your API.
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

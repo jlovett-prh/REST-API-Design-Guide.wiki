@@ -67,3 +67,5 @@ Take a look at [RFC 2119](https://www.ietf.org/rfc/rfc2119.txt) for more details
 
 # Contributing
 Contributions are welcome. New designs or change proposals should be discussed via [issues on the PRH UK guide repository](https://github.com/jlovett-prh/REST-API-Design-Guide/issues).
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

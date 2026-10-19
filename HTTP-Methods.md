@@ -98,3 +98,5 @@ Characteristics:
 Rules:
 * you SHOULD NOT use PUT for creation; instead we recommend using POST in most cases
 * :x: you MUST NOT use PUT for partial updates (partial updates are NOT idempotent)
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

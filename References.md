@@ -11,3 +11,5 @@
 * multipart/form-data RFC: https://www.ietf.org/rfc/rfc2388.txt
 * Content-Disposition header RFC: https://tools.ietf.org/html/rfc2183
 * HAL specification: http://stateless.co/hal_specification.html
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

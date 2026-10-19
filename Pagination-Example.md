@@ -59,3 +59,5 @@ GET /dogs?limit=25&offset=50
 
 ```
 > Handy formula: offset = (page - 1) * limit +1
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->

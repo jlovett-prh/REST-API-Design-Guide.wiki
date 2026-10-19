@@ -9,3 +9,5 @@ When REST API clients send update requests against your API, you MUST perform so
       * the last modification time stamp of the entity
     * the ETag is then hashed and encrypted using a key known only by the back-end application
       * this ensures that clients cannot forge ETag values
+
+<!-- PRH UK wiki maintenance: 19 October 2026. -->
