@@ -47,7 +47,7 @@ If we use transparent serialization mechanisms, then all the information present
     id: "1",
     firstName: "foo",
     lastName: "bar",
-    email: "foo.bar@nbb.be",
+    email: "foo.bar@prh-uk.example",
     phone: "+322...",
     address: "...",
     username: "foobar2000",

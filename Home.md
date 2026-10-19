@@ -1,8 +1,13 @@
-# About
+# Penguin Random House UK REST API Design Guide
+
 Welcome!
 
-This is the REST API Design Guide of the [National Bank of Belgium](https://www.nbb.be).
-This guide describes all design choices made for the creation of REST-like APIs at the National Bank of Belgium.
+This is the draft REST API Design Guide for Penguin Random House UK (PRH UK).
+It describes proposed design choices for REST-like APIs at PRH UK and is intended for review across business departments before adoption as a standard.
+
+This guide is adapted from the [National Bank of Belgium (NBB) REST API Design Guide](https://github.com/NationalBankBelgium/REST-API-Design-Guide). The inherited technical recommendations remain subject to PRH UK review.
+
+Example hosts and email addresses using `prh-uk.example` are illustrative placeholders, not operational PRH UK services.
 
 # Why
 Choices choices choices...
@@ -14,9 +19,9 @@ There are many design choices to make:
 
 When there are many options to choose from, development teams can argue forever about the best solution for each use case.
 
-There are various standardization efforts that cover a lot of ground and multiple ways to formalize "REST" APIs (e.g., json-api, OData, OpenAPI, ...) but none that catered for all aspects we wanted to cover in the APIs of the National Bank of Belgium.
+There are various standardization efforts that cover a lot of ground and multiple ways to formalize "REST" APIs (e.g., json-api, OData, OpenAPI, ...). PRH UK needs a shared set of design choices to apply consistently across its APIs.
 
-While preparing for the development of our APIs, we've decided to create our own design guide, with our own choices, covering our current and known future needs.
+This adaptation uses the NBB guide as a starting point for agreeing those choices and documenting PRH UK requirements.
 
 ## REST-like or truly RESTful?
 Leonard Richardson has listed different "maturity levels" for REST APIs. This is covered in details here: http://martinfowler.com/articles/richardsonMaturityModel.html
@@ -31,7 +36,7 @@ There are tools and libraries that can help you with implementing support for le
 
 *So to be clear, this is not a truly RESTful API design guide.*
 
-If you're curious, we had a very interesting discussion over this here:
+The original NBB discussions explain the background to this choice:
 * https://github.com/NationalBankBelgium/REST-API-Design-Guide/issues/8
 * https://github.com/NationalBankBelgium/REST-API-Design-Guide/issues/9
 
@@ -61,4 +66,4 @@ Here's how each term should be understood:
 Take a look at [RFC 2119](https://www.ietf.org/rfc/rfc2119.txt) for more details.
 
 # Contributing
-Contributions are welcome. New designs or change proposals should be discussed via issues on this repository.
+Contributions are welcome. New designs or change proposals should be discussed via [issues on the PRH UK guide repository](https://github.com/jlovett-prh/REST-API-Design-Guide/issues).

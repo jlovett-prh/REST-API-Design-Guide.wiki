@@ -1,12 +1,12 @@
 ```
 HTTP/1.1 400
 {
-    "type": "https://api.demo.nbb.be/v1/errors/validation",
+    "type": "https://api.demo.prh-uk.example/v1/errors/validation",
     "title": "Validation errors",
     "titleKey": "errors.validation",
     "errors": [
         {
-            "type": "https://api.demo.nbb.be/v1/errors/validation-user-invalid",
+            "type": "https://api.demo.prh-uk.example/v1/errors/validation-user-invalid",
             "title": "Invalid user information",
             "titleKey": "errors.validation.user.invalid",
             "detail": "The start date must be before the end date",
@@ -18,7 +18,7 @@ HTTP/1.1 400
             "identifier": "9335d74d-2649-4eec-a272-ab2803e25a40"
         },
         {
-            "type": "https://api.demo.nbb.be/v1/errors/validations-user-invalid",
+            "type": "https://api.demo.prh-uk.example/v1/errors/validations-user-invalid",
             "title": "Invalid user information",
             "titleKey": "errors.validation.user.invalid",
             "detail": "The username is already in use",

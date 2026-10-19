@@ -3,12 +3,12 @@ The following example shows how to provide parameter values:
 ```
 HTTP/1.1 400
 {
-    "type": "https://api.demo.nbb.be/v1/errors/validation",
+    "type": "https://api.demo.prh-uk.example/v1/errors/validation",
     "title": "Validation errors",
     "titleKey": "errors.validation",
     "errors": [
         {
-            "type": "https://api.demo.nbb.be/v1/errors/validation-user-invalid",
+            "type": "https://api.demo.prh-uk.example/v1/errors/validation-user-invalid",
             "title": "Invalid user information",
             "titleKey": "errors.validation.user.invalid",
             "detail": "The start date {0} must be after the current date {1}",

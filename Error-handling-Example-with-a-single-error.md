@@ -1,12 +1,12 @@
 ```
 HTTP/1.1 400
 {
-    "type": "https://api.demo.nbb.be/v1/errors/validation",
+    "type": "https://api.demo.prh-uk.example/v1/errors/validation",
     "title": "Validation errors",
     "titleKey": "errors.validation",
     "errors": [
         {
-            "type": "https://api.demo.nbb.be/v1/errors/user-invalid",
+            "type": "https://api.demo.prh-uk.example/v1/errors/user-invalid",
             "title": "Invalid user information",
             "titleKey": "errors.user.invalid",
             "detail": "The username is already in use",

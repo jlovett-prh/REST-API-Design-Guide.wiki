@@ -1,3 +1,9 @@
+# PRH UK adaptation history
+
+- **19 October 2026:** Rebranded the guide for Penguin Random House UK (PRH UK), clarified its draft status, updated navigation and replaced NBB example addresses with illustrative `prh-uk.example` addresses. Original attribution, licensing and historical references are retained. Technical recommendations have not been changed.
+
+# Original NBB guide history
+
 <table>
   <tbody>
     <tr>

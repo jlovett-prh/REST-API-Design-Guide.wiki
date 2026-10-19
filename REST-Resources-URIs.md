@@ -4,12 +4,12 @@
 `URI = scheme "://" authority "/" path [ "? query ] [ "#" fragment ]`
 
 # Example
-`https://www.nbb.be/hello-world?param1=value1&param2=value2#section1`
+`https://www.prh-uk.example/hello-world?param1=value1&param2=value2#section1`
 
 In the above example:
 * protocol/scheme: https://
 * sub-domain: www
-* domain: nbb.be
+* domain: prh-uk.example
 * path: /hello-world
 * query string: ?param1=value1
 * query parameters

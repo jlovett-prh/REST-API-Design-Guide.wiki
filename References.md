@@ -1,4 +1,4 @@
-* Introduction to REST: https://confluence.prd.nbb/display/ea/Introduction+to+REST
+* Original NBB internal reference (not a PRH UK resource; may be inaccessible): https://confluence.prd.nbb/display/ea/Introduction+to+REST
 * Richardson's Maturity model: http://martinfowler.com/articles/richardsonMaturityModel.html
 * HTTP specifications
   * http://tools.ietf.org/html/rfc7230

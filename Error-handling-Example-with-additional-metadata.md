@@ -3,7 +3,7 @@ The following example shows how to provide additional metadata:
 ```
 HTTP/1.1 400
 {
-    "type": "https://api.demo.nbb.be/v1/errors/validation",
+    "type": "https://api.demo.prh-uk.example/v1/errors/validation",
     "title": "Validation errors",
     "titleKey": "errors.validation",
     "metadata": {
@@ -11,7 +11,7 @@ HTTP/1.1 400
     },
     "errors": [
         {
-            "type": "https://api.demo.nbb.be/v1/errors/validation-user-invalid",
+            "type": "https://api.demo.prh-uk.example/v1/errors/validation-user-invalid",
             "title": "Invalid user information",
             "titleKey": "errors.validation.user.invalid",
             "detail": "The username does not respect the minimal length",
