@@ -1,5 +1,7 @@
 # Penguin Random House UK REST API Design Guide
 
+> :warning: **This guide has moved to Confluence, which is now the master copy:** [PRH REST API Design Guide](https://prh-uk.atlassian.net/wiki/display/API/PRH+REST+API+Design+Guide). These wiki pages are kept for history only and are no longer maintained.
+
 Welcome!
 
 This is the draft REST API Design Guide for Penguin Random House UK (PRH UK).

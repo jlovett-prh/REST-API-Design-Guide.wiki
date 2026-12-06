@@ -1,3 +1,5 @@
+**Moved to [Confluence](https://prh-uk.atlassian.net/wiki/display/API/PRH+REST+API+Design+Guide)** (master copy)
+
 [[History]]
 
 ## REST
